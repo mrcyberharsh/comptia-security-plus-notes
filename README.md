@@ -93,4 +93,4 @@ You may share and adapt the material with appropriate attribution, but you may n
 
 ---
 
-© 2026 Harsh Saini · MR CYBER
+© 2026 Harsh Saini · MR. CYBER PULSE
